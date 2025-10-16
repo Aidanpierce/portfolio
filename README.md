@@ -38,6 +38,10 @@ of formal degree education.
 TLDR: I'm not behind, my program just takes an extra year to finish.
 
 # Contact Info
-Email me at apb9041@rit.edu if you'd like to get in contact.
+If you'd like to get in contact:
+
+* Email me at apb9041@rit.edu, or
+
+* Find me on LinkedIn at [my profile](https://linkedin.com/in/aidanbehnwehner)
 
 I'm happy to chat!
